@@ -45,8 +45,6 @@ app.*.map.json
 /android/app/release
 
 # Environment & Secrets
-.env
-.env.*
 *.env
 
 # Keystores & Signing
@@ -55,4 +53,5 @@ app.*.map.json
 **/android/key.properties
 
 # Visual Studio Code
-.vscode/
+config.bat
+node_modules
